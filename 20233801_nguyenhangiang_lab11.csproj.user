@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai10_MiniProject.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai10_ThongTin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai1_GUIBusDAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai2_TinhTong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai3_GiaiPTBac1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai4_QuanLySinhVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai5_TimSinhVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai6_QuanLyDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai7_QuanLySanPham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai8_QuanLyNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\Bai9_QuanLySach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\MenuTongHop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
